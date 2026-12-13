@@ -1,0 +1,7 @@
+out/
+build/
+*.class
+*.jar
+*.kotlin_module
+.idea/
+*.iml
